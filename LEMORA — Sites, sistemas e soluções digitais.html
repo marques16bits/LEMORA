@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>LEMORA — Sites, sistemas e soluções digitais</title>
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="robots" content="index,follow" />
+    <meta name="theme-color" content="#080808" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "LEMORA",
+        "telephone": "+55-19-92010-8586",
+        "description": "Desenvolvimento de sites, sistemas empresariais, dashboards, aplicações web e automação de processos."
+      }
+    </script>
+    <meta
+      name="description"
+      content="A LEMORA desenvolve sites, sistemas empresariais, dashboards, aplicações web e automações para empresas que querem crescer."
+    />
+    <meta
+      property="og:title"
+      content="LEMORA — Tecnologia que transforma possibilidades em realidade"
+    />
+    <meta
+      property="og:description"
+      content="Sites, sistemas e soluções digitais inteligentes para empresas."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="data:," />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Hanken+Grotesk:wght@400;500;700&display=swap"
+    />
+
+  </head>
+  <body>
+    <a class="skip" href="#main">Ir para o conteúdo</a>
+    <div id="bar"></div>
+    <div id="loader" aria-hidden="true">
+      <img data-l="s" class="logoimg" alt="" />
+    </div>
+    <header id="hd">
+      <div class="wrap nav">
+        <a href="#hero" class="lgfx" aria-label="LEMORA — início"
+          ><img class="logoimg" data-l="h" alt="LEMORA"
+        /></a>
+        <button
+          id="burger"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="menu" id="menu">
+          <a href="#hero">Início</a><a href="#sobre">Sobre</a
+          ><a href="#servicos">Serviços</a><a href="#portfolio">Portfólio</a
+          ><a href="#processo">Como trabalhamos</a><a href="#contato">Contato</a
+          ><a class="btn y" href="#orcamento">Solicitar orçamento</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="hero">
+        <div class="wrap hgrid">
+          <div>
+            <h1>Seu negócio merece uma tecnologia à altura.</h1>
+            <p class="sub">
+              Desenvolvemos sites, sistemas e soluções digitais inteligentes
+              para empresas que querem crescer, evoluir e se destacar.
+            </p>
+            <div class="hbtn">
+              <a class="btn y" href="#servicos">Conheça nossas soluções</a
+              ><a class="btn" href="#contato">Fale com a LEMORA</a>
+            </div>
+          </div>
+          <div class="stage" aria-hidden="true">
+            <div class="ring a"><i></i></div>
+            <div class="ring b"><i></i></div>
+            <img class="sym logoimg" data-l="s" alt="" />
+            <span class="cube cube-top-left"></span
+            ><span
+              class="cube cube-bottom-right"
+            ></span>
+            <span class="pt pt-top-right"></span
+            ><span
+              class="pt pt-bottom-left"
+            ></span
+            ><span
+              class="pt pt-top-center"
+            ></span>
+          </div>
+        </div>
+      </section>
+
+      <section id="sobre">
+        <div class="wrap">
+          <div class="abt">
+            <h2 class="rv">Mais do que tecnologia. Criamos possibilidades.</h2>
+            <p class="sub rv no-margin">
+              A LEMORA nasceu com o propósito de transformar ideias em soluções
+              digitais. Unimos tecnologia, criatividade e estratégia para
+              desenvolver ferramentas que simplificam processos, melhoram
+              experiências e ajudam empresas a alcançar novos resultados.
+            </p>
+          </div>
+          <div class="pillars">
+            <div class="pil rv">
+              <h3>Tecnologia inteligente</h3>
+              <p>
+                Soluções construídas com ferramentas modernas e pensadas para
+                evoluir com o seu negócio.
+              </p>
+            </div>
+            <div class="pil rv">
+              <h3>Design funcional</h3>
+              <p>
+                Interfaces bonitas que também facilitam o dia a dia de quem usa.
+              </p>
+            </div>
+            <div class="pil rv">
+              <h3>Soluções personalizadas</h3>
+              <p>
+                Cada projeto parte da sua necessidade, não de um modelo pronto.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="servicos">
+        <div class="wrap">
+          <h2 class="rv">Tecnologia para cada necessidade do seu negócio.</h2>
+          <div class="grid" id="sv"></div>
+        </div>
+      </section>
+
+      <section id="portfolio">
+        <div class="wrap">
+          <h2 class="rv">Ideias transformadas em experiências digitais.</h2>
+          <p class="sub">
+            Empresas fictícias criadas para mostrar a qualidade do que a LEMORA
+            desenvolve: interface, organização e atenção aos detalhes.
+          </p>
+          <div class="chips" id="chips"></div>
+          <div class="pf" id="pf"></div>
+        </div>
+      </section>
+      <dialog id="dlg" aria-labelledby="dt">
+        <button class="x" aria-label="Fechar" id="dx">✕</button>
+        <div
+          class="dev"
+          id="dscr"
+          aria-hidden="true"
+        ></div>
+        <small id="dc" class="lime-text"></small>
+        <h3 id="dt"></h3>
+        <p id="dd" class="muted-text"></p>
+        <ul id="dl"></ul>
+        <span class="tag">Empresa fictícia criada para demonstração</span>
+        <p class="dialog-action">
+          <a class="btn y" id="dw" href="#">Quero algo assim</a>
+        </p>
+      </dialog>
+
+      <section id="processo">
+        <div class="wrap">
+          <h2 class="rv">Do planejamento à realidade.</h2>
+          <div class="tl" id="tl">
+            <div id="tlp"></div>
+            <div class="st" data-n="1">
+              <h3>Descoberta</h3>
+              <p>
+                Entendemos os objetivos, desafios e necessidades do cliente.
+              </p>
+            </div>
+            <div class="st" data-n="2">
+              <h3>Planejamento</h3>
+              <p>Definimos a estratégia, estrutura e funcionalidades.</p>
+            </div>
+            <div class="st" data-n="3">
+              <h3>Desenvolvimento</h3>
+              <p>Transformamos o planejamento em uma solução funcional.</p>
+            </div>
+            <div class="st" data-n="4">
+              <h3>Entrega</h3>
+              <p>Realizamos testes, ajustes e apresentação do projeto.</p>
+            </div>
+            <div class="st" data-n="5">
+              <h3>Evolução</h3>
+              <p>Oferecemos manutenção e melhorias contínuas.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="dif">
+        <div class="wrap">
+          <h2 class="rv">Por que a LEMORA.</h2>
+          <div class="dg" id="dg"></div>
+        </div>
+      </section>
+
+      <section id="faq">
+        <div class="wrap">
+          <h2 class="rv">Perguntas frequentes.</h2>
+          <div class="faq-container" id="fq"></div>
+        </div>
+      </section>
+      <section id="orcamento">
+        <div class="wrap">
+          <h2 class="rv">Monte sua solicitação de orçamento.</h2>
+          <p class="sub">
+            Escolha o que você precisa e receba um resumo. A proposta final é
+            feita após análise técnica.
+          </p>
+          <div class="calc">
+            <div id="cf"></div>
+            <aside class="sum" aria-live="polite">
+              <strong>Resumo da solicitação</strong>
+              <ul id="su"></ul>
+              <small
+                >Não há preço definido aqui. Valores são combinados depois de
+                uma análise técnica do projeto.</small
+              >
+              <div class="calculator-actions">
+                <a
+                  class="btn y"
+                  id="cw"
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Enviar pelo WhatsApp</a
+                ><button class="btn" id="cu" type="button">
+                  Usar no formulário
+                </button>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section id="contato" class="contact-section">
+        <div class="wrap">
+          <h2 class="rv">Vamos tirar seu projeto do papel?</h2>
+          <form id="fm" novalidate>
+            <label
+              >Nome completo<input
+                name="nome"
+                autocomplete="name"
+                required /><span class="er"></span
+            ></label>
+            <label
+              >Empresa<input name="empresa" autocomplete="organization" /><span
+                class="er"
+              ></span
+            ></label>
+            <label
+              >E-mail<input
+                name="email"
+                type="email"
+                autocomplete="email"
+                required /><span class="er"></span
+            ></label>
+            <label
+              >WhatsApp<input
+                name="zap"
+                type="tel"
+                autocomplete="tel"
+                placeholder="(19) 90000-0000"
+                required /><span class="er"></span
+            ></label>
+            <label>Serviço desejado<select name="serv"></select></label>
+            <label
+              >Orçamento estimado (opcional)<input
+                name="orc"
+                placeholder="Ex.: a combinar"
+            /></label>
+            <label class="full"
+              >Descrição do projeto<textarea
+                name="desc"
+                rows="4"
+                required
+              ></textarea
+              ><span class="er"></span
+            ></label>
+            <label
+              class="full privacy-label"
+              ><input
+                type="checkbox"
+                name="ok"
+                class="privacy-checkbox"
+              />Concordo com o tratamento dos meus dados para contato sobre este
+              projeto, conforme a
+              <a
+                href="#"
+                id="pv"
+                class="privacy-link"
+                >política de privacidade</a
+              >.</label
+            ><span class="er full" id="eok"></span>
+            <button class="btn y" type="submit">Enviar solicitação</button>
+            <div class="ok" id="ok" role="status"></div>
+          </form>
+          <h3 class="rv maintenance-title">
+            Manutenção e evolução do seu projeto
+          </h3>
+          <p class="sub">
+            Serviços recorrentes que podemos combinar depois da entrega. As
+            condições são definidas conforme cada projeto.
+          </p>
+          <div class="mn rv maintenance-grid">
+            <div><b>Manutenção de sites</b></div>
+            <div><b>Atualizações e correções</b></div>
+            <div><b>Suporte e monitoramento</b></div>
+            <div><b>Hospedagem, quando contratada</b></div>
+          </div>
+          <p class="dialog-action">
+            <a
+              class="btn"
+              href="https://wa.me/5519920108586?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20as%20condi%C3%A7%C3%B5es%20dos%20planos%20de%20manuten%C3%A7%C3%A3o."
+              target="_blank"
+              rel="noopener noreferrer"
+              >Consultar condições dos planos de manutenção</a
+            >
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="pvd">
+      <button class="x" id="pvd-close" aria-label="Fechar">✕</button>
+      <h3>Privacidade</h3>
+      <p class="muted-text">
+        Os dados enviados pelo formulário são registrados no servidor da LEMORA
+        e usados para responder à sua solicitação. Não inclua informações
+        sensíveis na descrição do projeto. Para solicitar acesso, correção ou
+        exclusão dos dados, fale conosco pelo WhatsApp.
+      </p>
+    </dialog>
+
+    <footer>
+      <div class="wrap">
+        <div class="fg">
+          <div>
+            <a href="#hero" class="lgfx" aria-label="LEMORA — voltar ao topo"
+              ><img class="logoimg" data-l="h" alt="LEMORA"
+            /></a>
+            <p class="muted-text">
+              Transformando negócios através da tecnologia.
+            </p>
+          </div>
+          <nav>
+            <a href="#hero">Início</a><a href="#sobre">Sobre</a
+            ><a href="#servicos">Serviços</a><a href="#portfolio">Portfólio</a
+            ><a href="#contato">Contato</a
+            ><a
+              href="#"
+              id="footer-privacy"
+              >Privacidade</a
+            ><a
+              href="https://wa.me/5519920108586"
+              target="_blank"
+              rel="noopener noreferrer"
+              >WhatsApp: +55 19 92010-8586</a
+            >
+          </nav>
+        </div>
+        <p class="copy">© 2026 LEMORA. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <a
+      id="wa"
+      href="https://wa.me/5519920108586?text=Ol%C3%A1!%20Conheci%20a%20LEMORA%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Falar com a LEMORA no WhatsApp"
+      ><svg
+        width="30"
+        height="30"
+        viewBox="0 0 24 24"
+        fill="#fff"
+        aria-hidden="true"
+      >
+        <path
+          d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-1.9.9-2.2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.8-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"
+        /></svg
+    ></a>
+  </body>
+</html>
